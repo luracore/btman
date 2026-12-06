@@ -1,0 +1,3 @@
+module Bluetooth
+Controller 1.0 Controller.qml
+Panel 1.0 Panel.qml
